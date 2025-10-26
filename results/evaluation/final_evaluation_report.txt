@@ -1,0 +1,58 @@
+================================================================================
+IMAGE TAMPERING DETECTION - FINAL EVALUATION REPORT
+================================================================================
+
+1. DATASET SUMMARY
+----------------------------------------
+Total Images: 12560
+Training Images: 8791
+Validation Images: 1885
+Test Images: 1884
+Authentic Images: 7437
+Tampered Images: 5123
+
+2. MODEL PERFORMANCE SUMMARY
+----------------------------------------
+Model           Type            Accuracy   Precision  Recall     F1-Score   ROC-AUC   
+-------------------------------------------------------------------------------------
+CustomCNN       Deep Learning   0.8296     0.7620     0.8464     0.8020     0.8926    
+SVM             Classical ML    0.7452     0.7169     0.6198     0.6648     0.8178    
+MobileNetV2     Deep Learning   0.7288     0.6426     0.7539     0.6938     0.8107    
+KNN             Classical ML    0.7123     0.6628     0.5990     0.6293     0.7854    
+LogisticRegression Classical ML    0.6953     0.6590     0.5234     0.5835     0.7464    
+ResNet50        Deep Learning   0.6067     0.5780     0.1302     0.2125     0.6318    
+
+3. BEST MODEL ANALYSIS
+----------------------------------------
+Best Model: CustomCNN
+Model Type: Deep Learning
+Test Accuracy: 0.8296
+Test Precision: 0.7620
+Test Recall: 0.8464
+Test F1-Score: 0.8020
+ROC-AUC: 0.8926
+Model Size: 2.60 MB
+Training Time: 4805.06 seconds
+
+4. KEY FINDINGS
+----------------------------------------
+Average Classical ML Accuracy: 0.7176
+Average Deep Learning Accuracy: 0.7217
+Deep Learning models outperformed Classical ML models on average
+
+Best Classical ML Model: SVM (Accuracy: 0.7452)
+Best Deep Learning Model: CustomCNN (Accuracy: 0.8296)
+
+Fastest Training: KNN (15.70 seconds)
+Smallest Model: LogisticRegression (0.00 MB)
+
+5. RECOMMENDATIONS
+----------------------------------------
+• The best model shows moderate performance, consider further improvements
+• Deep learning approach is recommended for this task
+• Consider transfer learning for better feature extraction
+
+6. PERFORMANCE TRADE-OFFS
+----------------------------------------
+For minimizing false positives, use: CustomCNN (Precision: 0.7620)
+For minimizing false negatives, use: CustomCNN (Recall: 0.8464)

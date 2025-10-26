@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Project datasets (do not commit)
+casia_tide_v2/
+CASIA2.0_revised/
+CASIA2.0_revised.zip
+
+# Large model artifacts (do not commit)
+results/models/
+results/features/*.npz
+results/evaluation/*.pkl
+results/*.pkl
+
+# Temporary/lock files
+~$*
+*.tmp
+*.log
+*.db
+
